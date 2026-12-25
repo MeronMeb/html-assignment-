@@ -11,7 +11,7 @@
     --shadow: 0 0.6rem 1.5rem rgba(71, 30, 19, 0.14);
 }
 
-/* ---------- Base (phones first) ---------- */
+
 * {
     box-sizing: border-box;
 }
@@ -54,7 +54,7 @@ a {
     white-space: nowrap;
 }
 
-/* ---------- Page headers ---------- */
+
 header {
     text-align: center;
     padding: 2.5rem 1rem;
@@ -87,7 +87,7 @@ header p {
     font-style: italic;
 }
 
-/* ---------- Navigation ---------- */
+
 .main-nav {
     position: sticky;
     top: 0;
@@ -124,7 +124,7 @@ header p {
     outline: 2px solid var(--white);
 }
 
-/* ---------- Content ---------- */
+
 main {
     max-width: 68rem;
     margin: 0 auto;
@@ -164,7 +164,7 @@ main section p {
     margin-right: auto;
 }
 
-/* ---------- Lists as cards ---------- */
+
 main section ul {
     display: grid;
     grid-template-columns: 1fr;
@@ -186,7 +186,7 @@ main section li strong {
     color: var(--brown);
 }
 
-/* ---------- Dress cards ---------- */
+
 .collection-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -208,7 +208,7 @@ main section li strong {
     margin: 1rem 0 0;
 }
 
-/* photo sits first, shaped like an arch */
+
 .dress-card {
     display: flex;
     flex-direction: column;
@@ -247,7 +247,7 @@ tbody tr:nth-child(even) {
     background-color: var(--blush);
 }
 
-/* ---------- Forms ---------- */
+
 form {
     max-width: 35rem;
     margin: 0 auto;
@@ -299,7 +299,7 @@ button:focus {
     outline: 2px solid var(--brown);
 }
 
-/* ---------- Footer ---------- */
+
 footer {
     padding: 2rem 1rem;
     text-align: center;
@@ -311,7 +311,58 @@ footer a {
     color: var(--white);
 }
 
-/* ---------- Wider screens ---------- */
+
+.feature-photo {
+    display: block;
+    width: 100%;
+    max-width: 24rem;
+    margin: 0 auto 1rem;
+    border-radius: 12rem 12rem 1rem 1rem;
+    box-shadow: var(--shadow);
+}
+
+.button-link {
+    display: inline-block;
+    padding: 0.7rem 1.6rem;
+    color: var(--white);
+    background-color: var(--brown);
+    border-radius: 2rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.button-link:hover,
+.button-link:focus {
+    background-color: var(--rose);
+}
+
+ol {
+    max-width: 30rem;
+    margin: 0 auto;
+    text-align: left;
+}
+
+details {
+    max-width: 40rem;
+    margin: 0 auto 0.75rem;
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    background-color: var(--blush);
+    border-radius: 0.8rem;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+iframe {
+    width: 100%;
+    border: 0;
+    border-radius: 1rem;
+}
+
+
 @media (min-width: 40rem) {
     h1 { font-size: 3.2rem; }
 
